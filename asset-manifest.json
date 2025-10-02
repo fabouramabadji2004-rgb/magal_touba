@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/magal_touba/static/css/main.323d7611.css",
+    "main.js": "/magal_touba/static/js/main.52cf7a58.js",
+    "index.html": "/magal_touba/index.html",
+    "main.323d7611.css.map": "/magal_touba/static/css/main.323d7611.css.map",
+    "main.52cf7a58.js.map": "/magal_touba/static/js/main.52cf7a58.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.323d7611.css",
+    "static/js/main.52cf7a58.js"
+  ]
+}
